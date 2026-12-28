@@ -38,8 +38,10 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .lugar{width:100%;background:#fff;border-radius:20px;padding:calc(var(--a)*1.6) 16px;font-size:16px}
 .lugar b{font-weight:600}.lugar p{margin:2px 0 0}
 .lugar a{color:inherit;text-underline-offset:3px}
-.firma{display:block;height:calc(var(--a)*5.2);margin:0 auto}
-footer p{margin:calc(var(--a)*.4) 0 0;font-size:14px;line-height:1.2;font-weight:500}
+/* el recorte tapa "Ginecología · Sexología" del logo; ahí va la matrícula */
+.firma{height:calc(var(--a)*7.6)}
+.firma img{display:block;height:100%;clip-path:polygon(0 0,100% 0,100% 65%,25% 65%,25% 100%,0 100%)}
+.firma span{position:absolute;left:26.9%;top:65%;font-size:clamp(13px,calc(var(--a)*1.75),15px);line-height:1;font-weight:500;letter-spacing:.05em;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -65,7 +67,7 @@ footer p{margin:calc(var(--a)*.4) 0 0;font-size:14px;line-height:1.2;font-weight
     <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Espora+43%2C+Ramos+Mej%C3%ADa%2C+Buenos+Aires">Espora 43, Ramos Mejía</a></p>
     <p>Lunes de 13:30 a 16:30 h</p>
   </section>
-  <footer><img class="firma" src="assets/firma-verde.svg" alt=""><p>MP 331522 · Tocoginecología</p></footer>
+  <footer class="firma"><img src="assets/firma-verde.svg" alt="Dra. Romero Meyer"><span>MP 331522</span></footer>
 </main>
 </body>
 </html>
